@@ -25,8 +25,8 @@ button, select, input { font: inherit; }
 .site-header nav a, .site-footer div a { color: var(--muted); font-weight: 600; font-size: .9rem; }
 .site-header nav a:hover, .site-footer div a:hover { color: var(--ink); }
 .site-header nav .nav-download { color: var(--lime); }
-.brand { display: inline-flex; align-items: center; gap: .65rem; font-size: 1.2rem; font-weight: 750; white-space: nowrap; }
-.mark { display: grid; place-items: center; width: 2rem; height: 1.55rem; border: 1px solid var(--lime); border-radius: .27rem; color: var(--lime); font-size: .76rem; letter-spacing: .04em; }
+.brand { position: relative; display: block; width: clamp(5rem, 24vw, 9rem); aspect-ratio: 4.55; overflow: hidden; flex: none; }
+.brand img { position: absolute; top: 50%; left: 50%; width: 114%; height: auto; transform: translate(-50%, -52%); }
 
 .hero { display: grid; grid-template-columns: .88fr 1.12fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(4.75rem, 9.4vw, 9.25rem); }
 .kicker { color: var(--lime); font-size: .84rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1.2rem; }
